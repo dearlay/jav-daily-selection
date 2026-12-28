@@ -73,3 +73,9 @@
 ---
 
 欢迎 Star ⭐ 点赞，欢迎按这套规则搭建你自己的每日评选。
+
+## 贡献者
+
+<img src="muse-avatar.webp" width="80" alt="Muse">
+
+**Muse** — 每日评选：选片、评分汇总、空间维护
